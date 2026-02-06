@@ -8,4 +8,10 @@ class User(BaseModel):
 
 @app.post("/users/register")
 def register_user(user: User):
-    return {"message": "User registered", "user": {"id": 1, "name": user.name}}
+    return {
+        "message": "User registered", 
+        "user": {
+                "id": 1, 
+                "name": user.name
+            }
+        }
